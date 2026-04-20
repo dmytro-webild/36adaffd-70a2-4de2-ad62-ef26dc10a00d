@@ -73,7 +73,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/mechanical-wrench-desk-with-copy-space_23-2148557961.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/mechanical-wrench-desk-with-copy-space_23-2148557961.jpg?_wi=1"
       imageAlt="Professional plumbing and heating services"
       mediaAnimation="blur-reveal"
       avatars={[
@@ -134,7 +134,7 @@ export default function LandingPage() {
       description="At Speedy Plumbing & Heating, we believe quality service shouldn't be stressful. We combine technical expertise with a courteous, transparent approach."
       subdescription="Our team prides itself on being fast, clean, and communicative, ensuring no surprises and 100% satisfaction."
       icon={ShieldCheck}
-      imageSrc="http://img.b2bpic.net/free-photo/full-shot-man-working-as-plumber_23-2150746297.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/full-shot-man-working-as-plumber_23-2150746297.jpg?_wi=1"
       mediaAnimation="slide-up"
     />
   </div>
@@ -166,7 +166,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/mechanical-wrench-desk-with-copy-space_23-2148557961.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/mechanical-wrench-desk-with-copy-space_23-2148557961.jpg?_wi=2",
           imageAlt: "professional plumber at work",
         },
         {
@@ -190,7 +190,7 @@ export default function LandingPage() {
             },
           ],
           reverse: true,
-          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-working-as-plumber_23-2150746297.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-working-as-plumber_23-2150746297.jpg?_wi=2",
           imageAlt: "professional plumber at work",
         },
         {
@@ -214,7 +214,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/photo-metal-texture-pattern_58702-13577.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/photo-metal-texture-pattern_58702-13577.jpg?_wi=1",
           imageAlt: "professional plumber at work",
         },
       ]}
@@ -391,7 +391,7 @@ export default function LandingPage() {
 
   <div id="footer" data-section="footer">
       <FooterMedia
-      imageSrc="http://img.b2bpic.net/free-photo/photo-metal-texture-pattern_58702-13577.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/photo-metal-texture-pattern_58702-13577.jpg?_wi=2"
       logoText="Speedy Plumbing & Heating"
       columns={[
         {
